@@ -1,1 +1,0 @@
-![FIT Retail Index Report Blue Image](https://github.com/calvinw/BusMgmtBenchmarks/blob/main/fit-button-long-lockup-retail-index-report-blue.png)
