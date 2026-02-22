@@ -1,0 +1,1 @@
+![FIT Retail Index Report Blue Image](fit-button-long-lockup-retail-index-report-blue.png)
